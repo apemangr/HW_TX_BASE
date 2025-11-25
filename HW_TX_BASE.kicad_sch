@@ -7118,8 +7118,8 @@
 		)
 	)
 	(sheet
-		(at 87.63 139.7)
-		(size 34.29 25.4)
+		(at 113.03 116.84)
+		(size 25.4 15.24)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -7134,7 +7134,7 @@
 		)
 		(uuid "bbc6c731-0e51-4a74-95b0-688b4f2d9116")
 		(property "Sheetname" "Sensor Desgaste"
-			(at 87.63 138.9884 0)
+			(at 113.03 116.1284 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7143,7 +7143,7 @@
 			)
 		)
 		(property "Sheetfile" "Sensor_Desgaste.kicad_sch"
-			(at 87.63 165.6846 0)
+			(at 113.03 132.6646 0)
 			(effects
 				(font
 					(size 1.27 1.27)
