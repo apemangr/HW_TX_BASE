@@ -1,4 +1,4 @@
-26762028855637798
+26767321375782096
 Audio_Module
 Reverb_BTDR-1H
 Digital Reverberation Unit, http://www.belton.co.kr/inc/downfile.php?seq=17&file=pdf (footprint from http://www.uk-electronic.de/PDF/BTDR-1.pdf)
@@ -61592,6 +61592,27 @@ emi filter
 0
 5
 5
+Footprints
+VQFN24_3P6X5P6_TEX
+
+CD74HC4067RGYR 
+0
+25
+25
+Footprints
+VQFN24_3P6X5P6_TEX-L
+
+CD74HC4067RGYR 
+0
+25
+25
+Footprints
+VQFN24_3P6X5P6_TEX-M
+
+CD74HC4067RGYR 
+0
+25
+25
 Fuse
 FuseHolder_Blade_ATO_Littelfuse_FLR_178.6165
 Littelfuse fuse holder for ATO/FKS blade fuses, 80V, vertical, 20 x 6mm, PCB thickness up to 1.5mm, http://www.littelfuse.com/~/media/commercial-vehicle/datasheets/automotive-fuse-holders/ato/littelfuse-fuse-holder-ato-flr-pcb-datasheet.pdf

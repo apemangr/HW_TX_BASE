@@ -3131,6 +3131,16 @@
 	)
 	(wire
 		(pts
+			(xy 73.66 36.83) (xy 76.2 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d7230db-d6f5-40a9-af94-aae052aa8f46")
+	)
+	(wire
+		(pts
 			(xy 144.78 41.91) (xy 149.86 41.91)
 		)
 		(stroke
@@ -4026,6 +4036,28 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "ADC_DESG"
+		(shape input)
+		(at 76.2 36.83 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.143 1.143)
+			)
+			(justify left)
+		)
+		(uuid "bf082a0d-73e9-4742-981c-d5a832af9aaa")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 87.4318 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 				(hide yes)
 			)
 		)

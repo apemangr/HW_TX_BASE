@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "CD74HC4067RGYR")(type "KiCad")(uri "${KIPRJMOD}/symbols/CD74HC4067RGYR.kicad_sym")(options "")(descr ""))
+)
